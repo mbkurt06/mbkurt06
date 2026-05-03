@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Muhammet
 
-<!--
-**mbkurt06/mbkurt06** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I’m building a structured Cloud / DevOps / Security journey with hands-on projects.
 
-Here are some ideas to get you started:
+## Focus
+- Docker & Containerization
+- Traefik (routing, HTTPS)
+- Monitoring (Prometheus, Grafana)
+- Authentication (JWT)
+- Security fundamentals (TLS, API protection)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+👉 https://github.com/mbkurt06/cloud-journey
+
+## Goal
+Become a Cloud / DevOps Engineer with strong security fundamentals.
